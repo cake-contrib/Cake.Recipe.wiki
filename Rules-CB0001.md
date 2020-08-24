@@ -34,6 +34,8 @@ You can suppress the warning by using the `<NoWarn>` element in the `csproj` pro
 <NoWarn>$(NoWarn);CB0001</NoWarn>
 ```
 
+*NOTE: You may have to open and close the solution for the changes to take effect*
+
 ### Suppressing in code
 
 The violation can be suppressed in code using an attribute (either on class, or global)
